@@ -847,7 +847,7 @@
     },
     {
       "path": "mihomo/scenes/cn_direct.yaml",
-      "sha256": "797c5cebe1d3a858ddcbb7ce0b8b35adbe14dd053c3e84962dbc6f93e926624a",
+      "sha256": "1cb85d41cbf4a2c93cf13f415dccfdc7b732c6387cd7bf16c74ba9fe11bbbbba",
       "scene": "cn_direct",
       "client": "mihomo",
       "format": "rule-provider/classical",
@@ -1082,7 +1082,7 @@
     },
     {
       "path": "shadowrocket/hrules.conf",
-      "sha256": "7977ea60ececbcb3c4ab793f135b92a2807c4c777d38f0a35b5c6c21163f7f12",
+      "sha256": "90f715fbe8d0cfde53ecca480271983d34beffd5d7fe54db848fc7f20ee94e0a",
       "client": "shadowrocket",
       "format": "complete-config",
       "entries": 7085,
@@ -1090,7 +1090,7 @@
     },
     {
       "path": "v2rayn/hrules.json",
-      "sha256": "239beecd94dfd6103c832efa49bb9fb03f42230164716d2a816ae04a0661cd41",
+      "sha256": "6c1e8b70104565bfee09f66bbf65c9f68beaebcc14105666122a89acc00fc227",
       "client": "v2rayn",
       "format": "routing-ruleset",
       "entries": 20,
