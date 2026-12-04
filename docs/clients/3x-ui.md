@@ -5,13 +5,13 @@
 ## 标准版
 
 ```text
-https://raw.githubusercontent.com/hcloudlab/Hrules/main/mihomo/hosts/3x-ui/hrules-standard.yaml
+https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/hosts/3x-ui/hrules-standard.yaml
 ```
 
 ## 精细版
 
 ```text
-https://raw.githubusercontent.com/hcloudlab/Hrules/main/mihomo/hosts/3x-ui/hrules-strict.yaml
+https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/hosts/3x-ui/hrules-strict.yaml
 ```
 
 精细版继续沿用 `strict` 文件名，仅用于兼容既有 Raw URL。

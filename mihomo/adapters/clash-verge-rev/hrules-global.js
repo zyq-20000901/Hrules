@@ -10,7 +10,7 @@ function main(config) {
     scene_granularity: "fine", sensitive_exit_policy: "manual_region_or_node"
   };
   const fine = editionSpec.scene_granularity === "fine" || edition === "strict";
-  const providerBase = "https://raw.githubusercontent.com/hcloudlab/Hrules/main/mihomo/scenes";
+  const providerBase = "https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes";
 
   const rawNodeNames = Array.isArray(config.proxies)
     ? config.proxies.filter(p => p && p.type !== "direct" && p.name !== "DIRECT")
