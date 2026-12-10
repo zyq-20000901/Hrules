@@ -1056,7 +1056,7 @@
     },
     {
       "path": "mihomo/hosts/3x-ui.yaml",
-      "sha256": "115b16d000b214e6441e67792838e7e0c4a4a787916e766507aba7f5d62466c4",
+      "sha256": "fd429d7d4c90d643ab4b8c5ee9f9dc86c844851c0c1cd8cf6f27a57f594979c7",
       "client": "mihomo",
       "format": "host-routing-layer",
       "host": "3x-ui",
@@ -1064,7 +1064,7 @@
     },
     {
       "path": "mihomo/hosts/3x-ui/hrules-standard.yaml",
-      "sha256": "115b16d000b214e6441e67792838e7e0c4a4a787916e766507aba7f5d62466c4",
+      "sha256": "fd429d7d4c90d643ab4b8c5ee9f9dc86c844851c0c1cd8cf6f27a57f594979c7",
       "client": "mihomo",
       "format": "host-routing-layer-edition",
       "host": "3x-ui",
@@ -1073,7 +1073,7 @@
     },
     {
       "path": "mihomo/hosts/3x-ui/hrules-strict.yaml",
-      "sha256": "51d06f4f9e02dac6b4f3ede66f804582ef2d4cfb7459bd402bcd72665a32d454",
+      "sha256": "751b7c0877a313b4ea7caa3c56e18524b59989116a374fe8e3df62c17a78232d",
       "client": "mihomo",
       "format": "host-routing-layer-edition",
       "host": "3x-ui",

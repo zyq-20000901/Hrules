@@ -74,6 +74,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/private_direct.yaml
     path: ./providers/private_direct.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-network-test:
     type: http
     behavior: classical
@@ -81,6 +82,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/network_test.yaml
     path: ./providers/network_test.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-sensitive-ai:
     type: http
     behavior: classical
@@ -88,6 +90,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/sensitive_ai.yaml
     path: ./providers/sensitive_ai.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-general-ai:
     type: http
     behavior: classical
@@ -95,6 +98,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/general_ai.yaml
     path: ./providers/general_ai.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-crypto-account:
     type: http
     behavior: classical
@@ -102,6 +106,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/crypto_account.yaml
     path: ./providers/crypto_account.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-us-banking-account:
     type: http
     behavior: classical
@@ -109,6 +114,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/us_banking_account.yaml
     path: ./providers/us_banking_account.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-brokerage-account:
     type: http
     behavior: classical
@@ -116,6 +122,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/brokerage_account.yaml
     path: ./providers/brokerage_account.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-financial-account:
     type: http
     behavior: classical
@@ -123,6 +130,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/financial_account.yaml
     path: ./providers/financial_account.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-streaming-media:
     type: http
     behavior: classical
@@ -130,6 +138,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/streaming_media.yaml
     path: ./providers/streaming_media.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-youtube-media:
     type: http
     behavior: classical
@@ -137,6 +146,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/youtube_media.yaml
     path: ./providers/youtube_media.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-telegram:
     type: http
     behavior: classical
@@ -144,6 +154,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/telegram.yaml
     path: ./providers/telegram.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-mainstream-proxy:
     type: http
     behavior: classical
@@ -151,6 +162,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/mainstream_proxy.yaml
     path: ./providers/mainstream_proxy.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-apple-global:
     type: http
     behavior: classical
@@ -158,6 +170,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/apple_global.yaml
     path: ./providers/apple_global.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-apple-intelligence-route:
     type: http
     behavior: classical
@@ -165,6 +178,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/apple_intelligence_route.yaml
     path: ./providers/apple_intelligence_route.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-apple-private-relay-route:
     type: http
     behavior: classical
@@ -172,6 +186,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/apple_private_relay_route.yaml
     path: ./providers/apple_private_relay_route.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-cn-direct:
     type: http
     behavior: classical
@@ -179,6 +194,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/zyq-20000901/Hrules/main/mihomo/scenes/cn_direct.yaml
     path: ./providers/cn_direct.yaml
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
   hrules-cn-ip:
     type: http
     behavior: ipcidr
@@ -186,6 +202,7 @@ rule-providers:
     url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs
     path: ./providers/hrules-cn-ip.mrs
     interval: 21600
+    proxy: "⚡ 最低延迟 [自动]"
 rules:
 - RULE-SET,hrules-private-direct,DIRECT,no-resolve
 - RULE-SET,hrules-cn-direct,DIRECT
