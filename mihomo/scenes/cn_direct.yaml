@@ -765,6 +765,7 @@ payload:
 - DOMAIN-SUFFIX,apidns.kwd.inkuai.com
 - DOMAIN-SUFFIX,apifox.com
 - DOMAIN-SUFFIX,apigwtencent.com
+- DOMAIN-SUFFIX,apikey.casa
 - DOMAIN-SUFFIX,apimkt.net
 - DOMAIN-SUFFIX,apipost.net
 - DOMAIN-SUFFIX,apk3.com
